@@ -18,6 +18,7 @@ em++ main.cpp \
   -s USE_ZLIB=1 \
   -s WASM=1 \
   -s SINGLE_FILE=1 \
+  -s SINGLE_FILE_BINARY_ENCODE=0 \
   -s MODULARIZE=1 \
   -s EXPORT_ES6=1 \
   -s EXPORT_NAME="spzwasm" \
