@@ -22,5 +22,6 @@ em++ main.cpp \
   -s EXPORT_ES6=1 \
   -s EXPORT_NAME="spzwasm" \
   -s ALLOW_MEMORY_GROWTH \
+  -s DYNAMIC_EXECUTION=0 \
   -s EXPORTED_FUNCTIONS="['_malloc', '_free']" \
   -s EXPORTED_RUNTIME_METHODS="['HEAPF32', 'HEAPU8']" 
